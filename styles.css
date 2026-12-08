@@ -1,14 +1,19 @@
 body{
-    background-color: rgb(237, 255, 249);
+    background-color: rgb(242, 242, 242);
 }
 
 p {
     margin: 0;
 }
 
+#body-container{
+    display: flex; 
+    width: 100%;
+}
+
 #left-bar{
     width: 20%;
-    background-color: rgb(0, 45, 26);
+    background-color: rgb(1, 53, 46);
     color: white;
     border-radius: 10px;
 }
@@ -37,7 +42,7 @@ p {
 }
 
 .menu-option-logo{
-    width: 30px; 
+    width: 25px; 
     padding: 10px; 
 }
 
@@ -47,4 +52,90 @@ p {
     font-size: 20px;
     font-weight: normal; 
     padding: 10px 10px 10px 0; 
+}
+
+#main-content-container{
+    width: 80%;
+    margin: 10px; 
+}
+
+#hero-card-container{
+    background-color: rgb(1, 53, 46);
+    color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px; 
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+}
+
+#eyebrow{
+    font-size: 14px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: uppercase;
+    color:rgb(118, 118, 118);
+}
+
+#main-header{
+    padding: 20px 0; 
+    font-size: 20px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#summary-header{
+    font-size: 15px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#summary-card-container{
+    display: grid; 
+    grid-template-columns: 3fr 3fr 3fr;
+    gap: 20px; 
+    padding-top: 20px; 
+}
+
+.summary-cards{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+#card-eyebrow{
+    font-size: 14px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: uppercase;
+    color:rgb(174, 254, 154);
+}
+
+#card-title{
+    padding: 20px 0; 
+    font-size: 21px;
+    font-weight: bold;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#card-description{
+    font-size: 14px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:rgb(203, 203, 203);
+}
+
+#canoe-image{
+    width: 80px; 
+}
+
+.type, .unit{
+    font-size: 18px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:rgb(144, 144, 144);
+}
+
+.value{
+    padding: 10px 0; 
+    color: rgb(1, 53, 46);
+    font-size: 25px;
+    font-weight: bold;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
