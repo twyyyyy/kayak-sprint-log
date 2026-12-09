@@ -13,29 +13,34 @@
             <p id="menu-sub-header">training space</p>
 
             <div class="menu-option-container">
-                <img class="menu-option-logo" src="/images/settings.png">
+                <img class="menu-option-logo" src="./images/settings.png">
                 <p class="menu-option-text">Overview</p>
             </div>
 
             <div class="menu-option-container">
-                <img class="menu-option-logo" src="/images/settings.png">
+                <img class="menu-option-logo" src="./images/settings.png">
                 <p class="menu-option-text">Training Log</p>
             </div>
 
             <div class="menu-option-container">
-                <img class="menu-option-logo" src="/images/settings.png">
+                <img class="menu-option-logo" src="./images/settings.png">
                 <p class="menu-option-text">Performance</p>
             </div>
 
             <div class="menu-option-container">
-                <img class="menu-option-logo" src="/images/settings.png">
+                <img class="menu-option-logo" src="./images/settings.png">
                 <p class="menu-option-text">Personal Best</p>
             </div>
         </div>
 
         <div id="main-content-container">
-            <p id="eyebrow">Monday - Sunday</p>
-            <p id="main-header">Training Overview</p>
+            <div id="top-content">
+                <div id="top-content-left">
+                    <p id="eyebrow">Monday - Sunday</p>
+                    <p id="main-header">Training Overview</p>
+                </div>
+                <a href="./log-session.html" id="log-session-button">+ Log Session</a>
+            </div>
             <div id="hero-card-container">
                 <div id="hero-card-left">
                     <p id="card-eyebrow">Train with Purpose</p>
@@ -43,7 +48,7 @@
                     <p id="card-description">Every Stroke Counts</p>
                 </div>
                 <div id="hero-card-right">
-                    <img id="canoe-image" src="/images/canoe.png">
+                    <img id="canoe-image" src="./images/canoe.png">
                 </div>
             </div>
             
@@ -68,8 +73,76 @@
                     <p class="unit">5h 12m</p>
                 </div>
             </div>
-        </div>
 
+            <div id="weekly-goals-container">
+                <div id="weekly-goals-header-row">
+                    <p id="weekly-training-header">Weekly Training Goals</p>
+                    <p>6 of 9 . 67%</p>
+                </div>
+
+                <div class="weekly-type">
+                    <img class="menu-option-logo" src="./images/settings.png">
+                    <p class="training-type">Water</p>
+                    <progress class="progress-bar" value="32" max="100">hello</progress>
+                    <p class="type-progress">3/4</p>
+                </div>                
+                
+                <div class="weekly-type">
+                    <img class="menu-option-logo" src="./images/settings.png">
+                    <p class="training-type">Run</p>
+                    <progress class="progress-bar" value="32" max="100">hello</progress>
+                    <p class="type-progress">1/2</p>
+                </div>        
+                
+                <div class="weekly-type">
+                    <img class="menu-option-logo" src="./images/settings.png">
+                    <p class="training-type">Gym</p>
+                    <progress class="progress-bar" value="32" max="100">hello</progress>
+                    <p class="type-progress">2/3</p>
+                </div>        
+            </div>
+
+            <div id="other-stats-container">
+                <div class="summary-cards">
+                    <p class="stat-headers">Training volume</p>
+                    <p class="unit">Distance by activity</p>
+                    <div id="bar-chart">
+                        <div class="bar-group">
+                            <div class="bar-block"></div>
+                            <p class="bar-text">M</p>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar-block"></div>
+                            <p class="bar-text">M</p>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar-block"></div>
+                            <p class="bar-text">M</p>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar-block"></div>
+                            <p class="bar-text">M</p>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar-block"></div>                            
+                            <p class="bar-text">M</p>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar-block"></div>                            
+                            <p class="bar-text">M</p>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar-block"></div>                            
+                            <p class="bar-text">M</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="summary-cards">
+                    <p class="stat-headers">Training Intensity</p>
+                </div>
+            </div>
+        </div>
     </div>
 
 </body>

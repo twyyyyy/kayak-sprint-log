@@ -54,6 +54,26 @@ p {
     padding: 10px 10px 10px 0; 
 }
 
+#top-content{
+    display: flex;
+    justify-content: space-between;
+}
+
+#log-session-button{
+    background-color: rgb(165, 255, 165);
+    border-radius: 20px;
+    border: none;
+    margin: 10px 0;
+    padding: 10px; 
+    color: rgb(1, 53, 46);
+    font-weight: bold;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 18px;
+    display: flex; 
+    align-items: center;
+    text-decoration: none;
+}
+
 #main-content-container{
     width: 80%;
     margin: 10px; 
@@ -83,8 +103,9 @@ p {
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-#summary-header{
-    font-size: 15px;
+#summary-header, #weekly-training-header, .stat-headers{
+    font-size: 18px;
+    font-weight: bold; 
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
@@ -138,4 +159,60 @@ p {
     font-size: 25px;
     font-weight: bold;
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#weekly-goals-header-row{
+    display: flex; 
+    justify-content: space-between;
+}
+
+.weekly-type{
+    display: flex; 
+    align-items: center;
+}
+
+#weekly-goals-container{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px; 
+}
+
+.training-type{
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:rgb(0, 55, 18);
+}
+
+.progress-bar{
+    margin: 0 20px; 
+    width: 100%;
+}
+
+#other-stats-container{
+    display: grid; 
+    grid-template-columns: 3fr 3fr;
+    gap: 20px; 
+    padding-top: 20px; 
+}
+
+#bar-chart{
+    display: flex; 
+    justify-content: space-evenly;
+    gap: 15px; 
+    margin-top: 20px;
+}
+
+.bar-block{
+    background-color: rgb(40, 121, 78);
+    height: 100px; 
+    margin-bottom: 10px;
+    width: 30px; 
+}
+
+.bar-text{
+    text-align: center; 
 }
